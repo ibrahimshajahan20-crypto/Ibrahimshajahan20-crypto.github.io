@@ -1,2 +1,2 @@
-# Ibrahimshajahan20-crypto.github.io
+# ibrahimshajahan20-crypto.github.io
 my personal portfolio - Ece student
